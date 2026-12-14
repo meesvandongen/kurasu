@@ -27,8 +27,8 @@
   "homepage": "https://github.com/meesvandongen/kurasu",
   "devDependencies": {
     "@changesets/cli": "^3.0.0",
-    "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^14.0.0",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.0.0",
     "@types/react": "^18.2.6",
     "@types/react-dom": "^18.2.4",
     "@vitejs/plugin-react": "^6.0.0",
