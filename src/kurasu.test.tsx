@@ -187,12 +187,11 @@ it("should forward unknown props to components", () => {
 
   const TestComponent = kurasu(Button, "");
   render(<TestComponent isOpen={true} />);
-  expect(Button).toHaveBeenCalledWith(
+  expect(Button.mock.calls[0]?.[0]).toEqual(
     expect.objectContaining({
       isOpen: true,
       className: "",
-    }),
-    expect.anything()
+    })
   );
 });
 
